@@ -8,3 +8,7 @@
 .pill{white-space:nowrap;flex-shrink:0}.source{flex-shrink:0}@media(max-width:640px){nav{min-width:0;gap:4px}.pill{font-size:11px;padding:8px 10px}.brand{gap:5px}.brand img{width:16px}.source{font-size:16px;padding:8px 10px}.caption{font-size:11px}.baseline p{font-size:11px}.window-bar>span{font-size:9px}.hero h1{font-size:18vw}}
 @media(max-width:360px){header{padding-left:12px;padding-right:12px}.pill{padding:8px;font-size:11px}.brand img{display:none}.source{padding:8px;font-size:16px}}
 .resource-arrow{display:flex;justify-content:flex-end}
+.remote{height:650px;background:#dfe4ec;justify-content:flex-end;padding:44px 10% 44px 6%}
+.remote .poster{left:7%;top:15%;color:#4e607c}
+@media(max-width:1000px){.remote{justify-content:center;padding:40px 20px}}
+@media(max-width:640px){.remote{height:560px}.remote-feature figcaption{display:block}.remote-feature figcaption p{max-width:none;text-align:left;margin-top:10px}.remote-feature h3{max-width:none}}
